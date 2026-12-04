@@ -681,6 +681,31 @@
     "placeEn": "Hokkoku Shimbun Akabane Hall (Kanazawa)"
   },
   {
+    "id": "485015",
+    "name": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ Link Live Dream ～おいでよ！石川大観光Ⅱ～ Day.1",
+    "href": "/events/485015",
+    "url": "https://www.eventernote.com/events/485015",
+    "date": "2026-11-28",
+    "rawDate": "2026-11-28 (土)",
+    "dayOfWeek": "土",
+    "place": "石川県産業展示館",
+    "artists": [
+      "蓮ノ空女学院スクールアイドルクラブ",
+      "楡井希実",
+      "野中ここな",
+      "佐々木琴子",
+      "菅叶和",
+      "月音こな",
+      "櫻井陽菜",
+      "葉山風花",
+      "来栖りん",
+      "三宅美羽",
+      "進藤あまね"
+    ],
+    "nameEn": "LoveLive! Hasunosora Girls' High School Idol Club Link Live Dream ~Come Visit! Ishikawa Grand Sightseeing II~ Day.1",
+    "placeEn": "Ishikawa Industrial Exhibition Hall"
+  },
+  {
     "id": "464372",
     "name": "LoveLive! Series 15th Anniversary ラブライブ！フェス Day.2",
     "href": "/events/464372",
