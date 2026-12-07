@@ -3254,12 +3254,12 @@
           "浅井七海",
           "南野巴那",
           "杏ジュリア",
-          "井上音生",
+          "及川結依",
           "清水理子",
-          "村山結香",
+          "井上音生",
           "由良朱合",
-          "久保ユリカ",
-          "RAISE A SUILEN"
+          "村山結香",
+          "久保ユリカ"
         ],
         "nameEn": "LoveLive! Series 15th Anniversary LoveLive! Fes Day.1",
         "placeEn": "Vantelin Dome Nagoya"
@@ -3340,12 +3340,12 @@
           "浅井七海",
           "南野巴那",
           "杏ジュリア",
-          "井上音生",
+          "及川結依",
           "清水理子",
-          "村山結香",
+          "井上音生",
           "由良朱合",
-          "久保ユリカ",
-          "RAISE A SUILEN"
+          "村山結香",
+          "久保ユリカ"
         ],
         "nameEn": "LoveLive! Series 15th Anniversary LoveLive! Fes Day.2",
         "placeEn": "Vantelin Dome Nagoya"
@@ -3645,12 +3645,12 @@
         "dayOfWeek": "土",
         "place": "東京ガーデンシアター",
         "artists": [
+          "Poppin'Party",
           "愛美",
           "大塚紗英",
           "西本りみ",
           "大橋彩香",
-          "伊藤彩沙",
-          "野口瑠璃子"
+          "伊藤彩沙"
         ],
         "nameEn": "BanG Dream! 13th☆LIVE DAY1 : Poppin'Party「Now Roading♪♪」",
         "placeEn": "Tokyo Garden Theater"
@@ -3665,12 +3665,12 @@
         "dayOfWeek": "日",
         "place": "東京ガーデンシアター",
         "artists": [
+          "夢限大みゅーたいぷ",
           "仲町あられ",
           "宮永ののか",
           "峰月律",
           "藤都子",
-          "千石ユノ",
-          "Poppin'Party"
+          "千石ユノ"
         ],
         "nameEn": "BanG Dream! 13th☆LIVE DAY2 : Mugendai Mewtype「DIMENSIONAL OVERLAP」",
         "placeEn": "Tokyo Garden Theater"
@@ -3701,11 +3701,11 @@
           "浅井七海",
           "南野巴那",
           "杏ジュリア",
-          "井上音生",
+          "及川結依",
           "清水理子",
-          "村山結香",
+          "井上音生",
           "由良朱合",
-          "久保ユリカ"
+          "村山結香"
         ],
         "nameEn": "LoveLive! Series 15th Anniversary LoveLive! Fes Eve Festival FILM LIVE ~Time Capsule to the Future~ Day.2 (Matinee)",
         "placeEn": "Shibuya LOVEZ"
@@ -3720,12 +3720,12 @@
         "dayOfWeek": "月",
         "place": "東京ガーデンシアター",
         "artists": [
+          "RAISE A SUILEN",
           "Raychell",
           "小原莉子",
           "夏芽",
           "倉知玲鳳",
-          "紡木吏佐",
-          "夢限大みゅーたいぷ"
+          "紡木吏佐"
         ],
         "nameEn": "BanG Dream! 13th☆LIVE DAY3 : RAISE A SUILEN「EXTREME EXPRESS」",
         "placeEn": "Tokyo Garden Theater"
@@ -3884,20 +3884,20 @@
         "place": "東京体育館 メインアリーナ",
         "artists": [
           "プロジェクトセカイ カラフルステージ！",
+          "野口瑠璃子",
           "礒部花凜",
           "中島由貴",
-          "小倉唯",
           "降幡愛",
+          "秋奈",
           "鷲見友美ジェナ",
           "今井文也",
           "廣瀬大介",
           "Machico",
+          "土岐隼一",
           "楠木ともり",
-          "岡村さやか",
           "田辺留依",
           "鈴木みのり",
-          "佐藤日向",
-          "土岐隼一"
+          "佐藤日向"
         ],
         "nameEn": "Project SEKAI 6th Anniversary Appreciation Festival DAY1",
         "placeEn": "Tokyo Metropolitan Gymnasium Main Arena"
@@ -3913,12 +3913,13 @@
         "place": "東京体育館 メインアリーナ",
         "artists": [
           "プロジェクトセカイ カラフルステージ！",
+          "野口瑠璃子",
           "礒部花凜",
           "中島由貴",
           "小倉唯",
           "吉岡茉祐",
-          "本泉莉奈",
           "降幡愛",
+          "本泉莉奈",
           "秋奈",
           "鷲見友美ジェナ",
           "今井文也",
@@ -3927,8 +3928,7 @@
           "楠木ともり",
           "田辺留依",
           "鈴木みのり",
-          "佐藤日向",
-          "土岐隼一"
+          "佐藤日向"
         ],
         "nameEn": "Project SEKAI 6th Anniversary Appreciation Festival DAY2",
         "placeEn": "Tokyo Metropolitan Gymnasium Main Arena"
@@ -4094,8 +4094,9 @@
           "宮本佳林",
           "安本彩花",
           "仲村悠菜",
+          "井上音生",
           "村山結香",
-          "久保ユリカ",
+          "岡村さやか",
           "蒼乃夕妃",
           "池田珠理",
           "加藤伊音",
@@ -4103,9 +4104,8 @@
           "金井ひとみ",
           "栗本彩未",
           "夏目桃佳",
-          "村田一紗",
           "スクールアイドルミュージカル",
-          "星街すいせい"
+          "村田一紗"
         ],
         "nameEn": "School Idol Musical Main Performance 9/19",
         "placeEn": "New National Theatre Tokyo (Playhouse)"
@@ -4435,9 +4435,9 @@
         "place": "iichiko総合文化センター(大分県立総合文化センター) グランシアタ",
         "artists": [
           "プロジェクトセカイ カラフルステージ！",
+          "田辺留依",
           "鈴木みのり",
-          "佐藤日向",
-          "土岐隼一"
+          "佐藤日向"
         ],
         "nameEn": "Project SEKAI Unit Fan Meeting Nightcord at 25:00 in Oita Matinee",
         "placeEn": "iichiko Grand Theater (Oita)"
@@ -4453,9 +4453,9 @@
         "place": "iichiko総合文化センター(大分県立総合文化センター) グランシアタ",
         "artists": [
           "プロジェクトセカイ カラフルステージ！",
+          "田辺留依",
           "鈴木みのり",
-          "佐藤日向",
-          "土岐隼一"
+          "佐藤日向"
         ],
         "nameEn": "Project SEKAI Unit Fan Meeting Nightcord at 25:00 in Oita Evening",
         "placeEn": "iichiko Grand Theater (Oita)"
@@ -4528,7 +4528,7 @@
         "dayOfWeek": "月",
         "place": "下北沢シャングリラ",
         "artists": [
-          "青木陽菜",
+          "LustQueen",
           "結那",
           "月音こな"
         ],
@@ -4545,7 +4545,7 @@
         "dayOfWeek": "火",
         "place": "Kアリーナ横浜",
         "artists": [
-          "LustQueen"
+          "星街すいせい"
         ],
         "nameEn": "HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar Yokohama DAY1",
         "placeEn": "K-Arena Yokohama"
@@ -4560,7 +4560,7 @@
         "dayOfWeek": "水",
         "place": "Kアリーナ横浜",
         "artists": [
-          "LustQueen"
+          "星街すいせい"
         ],
         "nameEn": "HOSHIMACHI SUISEI ARENA TOUR 2026 Once Upon a Stellar Yokohama DAY2",
         "placeEn": "K-Arena Yokohama"
@@ -5182,9 +5182,9 @@
         "place": "LINE CUBE SHIBUYA (渋谷公会堂)",
         "artists": [
           "プロジェクトセカイ カラフルステージ！",
+          "野口瑠璃子",
           "礒部花凜",
-          "中島由貴",
-          "小倉唯"
+          "中島由貴"
         ],
         "nameEn": "Project SEKAI Unit Fan Meeting Leo/need in Tokyo Matinee",
         "placeEn": "LINE CUBE SHIBUYA"
@@ -5200,9 +5200,9 @@
         "place": "LINE CUBE SHIBUYA (渋谷公会堂)",
         "artists": [
           "プロジェクトセカイ カラフルステージ！",
+          "野口瑠璃子",
           "礒部花凜",
-          "中島由貴",
-          "小倉唯"
+          "中島由貴"
         ],
         "nameEn": "Project SEKAI Unit Fan Meeting Leo/need in Tokyo Evening",
         "placeEn": "LINE CUBE SHIBUYA"
@@ -5217,6 +5217,7 @@
         "dayOfWeek": "日",
         "place": "国営ひたち海浜公園",
         "artists": [
+          "青木陽菜",
           "CANDY TUNE",
           "CUTIE STREET",
           "高嶺のなでしこ",
@@ -5229,9 +5230,8 @@
           "羊宮妃那",
           "立石凛",
           "小日向美香",
-          "MORE STAR",
           "林鼓子",
-          "HINAPIYOBAND",
+          "MORE STAR",
           "Liella!",
           "伊達さゆり",
           "Liyuu(黎獄)",
@@ -5244,12 +5244,13 @@
           "絵森彩",
           "結那",
           "坂倉花",
+          "RAISE A SUILEN",
           "Raychell",
           "小原莉子",
           "夏芽",
           "倉知玲鳳",
           "紡木吏佐",
-          "夢限大みゅーたいぷ",
+          "HINAPIYOBAND",
           "YOUSAY",
           "藤本ひかり",
           "矢尾拓也",
@@ -5270,8 +5271,7 @@
           "METALVERSE",
           "HAPPY CREATORS",
           "来島エル",
-          "SILENT SIREN",
-          "タイムマシーン3号"
+          "SILENT SIREN"
         ],
         "nameEn": "LuckyFes’26 DAY2",
         "placeEn": "Hitachi Seaside Park (Ibaraki)"
@@ -5441,9 +5441,9 @@
           "絵森彩",
           "結那",
           "坂倉花",
+          "タイムマシーン3号",
           "関太(タイムマシーン3号)",
-          "山本浩司(タイムマシーン3号)",
-          "蒼井翔太"
+          "山本浩司(タイムマシーン3号)"
         ],
         "nameEn": "『LoveLive! Superstar!! Liella!Chu-Torie Live!! 2026』8/1(Evening)",
         "placeEn": "LaLa arena TOKYO-BAY"
@@ -5470,9 +5470,9 @@
           "絵森彩",
           "結那",
           "坂倉花",
-          "関太(タイムマシーン3号)",
-          "蒼井翔太",
-          "山本浩司(タイムマシーン3号)"
+          "タイムマシーン3号",
+          "山本浩司(タイムマシーン3号)",
+          "関太(タイムマシーン3号)"
         ],
         "nameEn": "『LoveLive! Superstar!! Liella!Chu-Torie Live!! 2026』8/1(Matinee)",
         "placeEn": "LaLa arena TOKYO-BAY"
@@ -5716,14 +5716,14 @@
         "dayOfWeek": "土",
         "place": "ぴあアリーナMM",
         "artists": [
-          "Saint Snow",
+          "Guilty Kiss",
           "逢田梨香子",
           "小林愛香",
           "鈴木愛奈",
+          "Saint Snow",
           "田野アサミ",
-          "GKSS",
-          "土岐隼一",
-          "MEG"
+          "佐藤日向",
+          "GKSS"
         ],
         "nameEn": "LoveLive! Sunshine!! Guilty Kiss × Saint Snow TWO-MAN LIVE \"VS\" Day.1",
         "placeEn": "Pia Arena MM (Yokohama)"
@@ -5738,19 +5738,19 @@
         "dayOfWeek": "日",
         "place": "ぴあアリーナMM",
         "artists": [
-          "Saint Snow",
+          "Guilty Kiss",
           "逢田梨香子",
           "小林愛香",
           "鈴木愛奈",
+          "Saint Snow",
           "田野アサミ",
+          "佐藤日向",
           "GKSS",
-          "土岐隼一",
           "MEG",
           "山本淳也",
           "櫻井陸来",
           "奈良悠樹",
-          "西村奈央",
-          "トゲナシトゲアリ"
+          "西村奈央"
         ],
         "nameEn": "LoveLive! Sunshine!! Guilty Kiss × Saint Snow TWO-MAN LIVE Day.2",
         "placeEn": "Pia Arena MM (Yokohama)"
@@ -5765,7 +5765,7 @@
         "dayOfWeek": "水",
         "place": "SGC HALL ARIAKE(SGCホール有明)",
         "artists": [
-          "LustQueen"
+          "星街すいせい"
         ],
         "nameEn": "Hoshiyomi Pajama Party Vol.1 Tokyo",
         "placeEn": "SGC HALL ARIAKE"
@@ -5780,6 +5780,7 @@
         "dayOfWeek": "金",
         "place": "幕張メッセ 国際展示場ホール",
         "artists": [
+          "蒼井翔太",
           "angela",
           "atsuko(angela)",
           "KATSU(angela)",
@@ -5802,17 +5803,16 @@
           "KAZUKI(MADKID)",
           "LIN(MADKID)",
           "SHIN(MADKID)",
-          "May'n",
+          "RAISE A SUILEN",
           "Raychell",
           "小原莉子",
           "夏芽",
           "倉知玲鳳",
           "紡木吏佐",
-          "夢限大みゅーたいぷ",
-          "CANDY TUNE",
+          "青木陽菜",
+          "May'n",
           "harmoe",
           "岩田陽葵",
-          "山崎淳",
           "小泉萌香",
           "いきづらい部！",
           "綾咲穂音",
@@ -5825,11 +5825,11 @@
           "天沢朱音",
           "小戸森穂花",
           "涼ノ瀬葵音",
+          "山崎淳",
           "IMAJO(サイキックラバー)",
           "村上聖",
           "今井隼",
-          "菊嶋亮一",
-          "ARCANA PROJECT"
+          "菊嶋亮一"
         ],
         "nameEn": "Animelo Summer Live 2026 -Messenger- DAY1",
         "placeEn": "Makuhari Messe International Exhibition Hall"
@@ -5844,6 +5844,7 @@
         "dayOfWeek": "金",
         "place": "幕張メッセ 国際展示場ホール",
         "artists": [
+          "ARCANA PROJECT",
           "桜野羽咲",
           "花宮ハナ(トリアエズ・ハナ)",
           "相田詩音",
@@ -5861,8 +5862,7 @@
           "咲川ひなの",
           "本村玲奈",
           "三波春香",
-          "百瀬帆南",
-          "Guilty Kiss"
+          "百瀬帆南"
         ],
         "nameEn": "Animelo Summer Live 2026 -Messenger- DAY1 Mini Stage animelo presents Special Summer Live！⁣【ARCANA PROJECT/DayRe:/Maebashi Witches】",
         "placeEn": "Makuhari Messe International Exhibition Hall"
@@ -6816,10 +6816,10 @@
         "dayOfWeek": "金",
         "place": "東京ガーデンシアター",
         "artists": [
+          "トゲナシトゲアリ",
           "理名",
           "夕莉",
-          "朱李",
-          "アイドルマスターシャイニーカラーズ"
+          "朱李"
         ],
         "nameEn": "Togenashi Togeari TOUR 2026 FINAL “Pulsing Future -ENCORE-”",
         "placeEn": "Tokyo Garden Theater"
@@ -7592,10 +7592,10 @@
         "dayOfWeek": "金",
         "place": "Zepp DiverCity (TOKYO)",
         "artists": [
+          "トゲナシトゲアリ",
           "理名",
           "夕莉",
-          "朱李",
-          "アイドルマスターシャイニーカラーズ"
+          "朱李"
         ],
         "nameEn": "Togenashi Togeari Zepp Tour 2026 “Pulsing Future” Zepp Diver City day1",
         "placeEn": "Zepp DiverCity (TOKYO)"
@@ -7610,11 +7610,11 @@
         "dayOfWeek": "土",
         "place": "厚木市文化会館 大ホール",
         "artists": [
+          "天狼群",
           "橘杏咲",
-          "松岡美里",
           "花宮初奈",
-          "花井美春",
-          "Afterglow"
+          "松岡美里",
+          "花井美春"
         ],
         "nameEn": "Tenrougun 1st LIVE -Fenrir- Night Session",
         "placeEn": "Atsugi City Culture Hall"
@@ -7629,11 +7629,11 @@
         "dayOfWeek": "土",
         "place": "厚木市文化会館 大ホール",
         "artists": [
+          "天狼群",
           "橘杏咲",
-          "松岡美里",
           "花宮初奈",
-          "花井美春",
-          "Afterglow"
+          "松岡美里",
+          "花井美春"
         ],
         "nameEn": "Tenrougun 1st LIVE -Fenrir- Day Session",
         "placeEn": "Atsugi City Culture Hall"
@@ -7852,41 +7852,41 @@
         "dayOfWeek": "土",
         "place": "Kアリーナ横浜",
         "artists": [
+          "Poppin'Party",
           "愛美",
           "大塚紗英",
           "西本りみ",
           "大橋彩香",
           "伊藤彩沙",
-          "野口瑠璃子",
+          "Afterglow",
           "佐倉綾音",
           "Pastel＊Palettes",
           "前島亜美",
           "Roselia",
           "相羽あいな",
           "工藤晴香",
+          "中島由貴",
           "櫻川めぐ",
-          "小倉唯",
           "志崎樺音",
           "ハロー、ハッピーワールド！",
           "伊藤美来",
           "Morfonica",
-          "直田姫奈",
           "進藤あまね",
+          "直田姫奈",
           "西尾夕香",
           "mika(Morfonica)",
           "Ayasa",
-          "三澤紗千香",
+          "RAISE A SUILEN",
           "Raychell",
           "小原莉子",
           "夏芽",
           "倉知玲鳳",
           "紡木吏佐",
-          "夢限大みゅーたいぷ",
+          "MyGO!!!!!",
           "羊宮妃那",
           "立石凛",
+          "青木陽菜",
           "小日向美香",
-          "CANDY TUNE",
-          "MORE STAR",
           "林鼓子",
           "Ave Mujica",
           "佐々木李子",
@@ -7894,12 +7894,13 @@
           "岡田夢以",
           "米澤茜",
           "高尾奏音",
+          "夢限大みゅーたいぷ",
           "仲町あられ",
           "宮永ののか",
           "峰月律",
           "藤都子",
           "千石ユノ",
-          "Poppin'Party",
+          "三澤紗千香",
           "加藤英美里",
           "金元寿子",
           "小澤亜李",
@@ -7910,8 +7911,7 @@
           "吉田有里",
           "豊田萌絵",
           "黒沢ともよ",
-          "日笠陽子",
-          "初音ミク"
+          "日笠陽子"
         ],
         "nameEn": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」",
         "placeEn": "K-Arena Yokohama"
@@ -8290,6 +8290,7 @@
         "dayOfWeek": "火",
         "place": "THEATER MILANO-Za(シアターミラノ座)",
         "artists": [
+          "守乃まも",
           "大竹美希",
           "小山内花凜",
           "大森未来衣",
@@ -8301,8 +8302,7 @@
           "森本さくら",
           "中橋沙里乃",
           "野田裕貴",
-          "斉藤瑞季",
-          "=LOVE"
+          "斉藤瑞季"
         ],
         "nameEn": "LIVE STAGE \"Bocchi the Rock!\" 2026 RE:boot 2/1012:30 (Stage)",
         "placeEn": "THEATER MILANO-Za (Shinjuku)"
@@ -8317,10 +8317,10 @@
         "dayOfWeek": "水",
         "place": "KT Zepp Yokohama",
         "artists": [
-          "理名",
-          "アイドルマスターシャイニーカラーズ",
+          "トゲナシトゲアリ",
           "朱李",
-          "夕莉"
+          "夕莉",
+          "理名"
         ],
         "nameEn": "Togenashi Togeari Zepp Tour 2026 “Pulsing Future” KT Zepp Yokohama",
         "placeEn": "KT Zepp Yokohama"
@@ -8335,8 +8335,8 @@
         "dayOfWeek": "木",
         "place": "アニメイト池袋本店 9F animate hall BLACK",
         "artists": [
+          "天狼群",
           "橘杏咲",
-          "松岡美里",
           "花宮初奈"
         ],
         "nameEn": "Tenrougun Send-Off Party ~Spring Thunder~",
@@ -8352,6 +8352,7 @@
         "dayOfWeek": "金",
         "place": "THEATER MILANO-Za(シアターミラノ座)",
         "artists": [
+          "守乃まも",
           "大竹美希",
           "小山内花凜",
           "大森未来衣",
@@ -8363,8 +8364,7 @@
           "森本さくら",
           "中橋沙里乃",
           "野田裕貴",
-          "斉藤瑞季",
-          "=LOVE"
+          "斉藤瑞季"
         ],
         "nameEn": "LIVE STAGE \"Bocchi the Rock!\" 2026 RE:boot 2/1319:00 (Live)",
         "placeEn": "THEATER MILANO-Za (Shinjuku)"
@@ -8379,12 +8379,12 @@
         "dayOfWeek": "土",
         "place": "国立代々木競技場第一体育館",
         "artists": [
+          "初音ミク",
           "堀江晶太",
           "ゆーまお(ヒトリエ)",
           "山本陽介",
           "三沢崇篤",
-          "柴﨑洋輔",
-          "守乃まも"
+          "柴﨑洋輔"
         ],
         "nameEn": "DECO*27 × Hatsune Miku LIVE \"Hello\" Matinee",
         "placeEn": "Yoyogi National 1st Gymnasium"
@@ -8757,21 +8757,21 @@
         "place": "KT Zepp Yokohama",
         "artists": [
           "浅井七海",
-          "小越春花",
+          "Maajuu",
           "絵森彩",
-          "LINKL PLANET",
+          "小越春花",
           "来栖りん",
           "斉藤朱夏",
           "鈴木愛奈",
           "宮野芹",
+          "LINKL PLANET",
           "天川れみ",
           "荒井芽依",
           "尾本侑樹奈",
           "佐藤咲菜",
           "鈴木華凜",
           "東恩納瑠花",
-          "宮﨑菜々",
-          "スリーズブーケ"
+          "宮﨑菜々"
         ],
         "nameEn": "Special Live Event Let’s have fun together",
         "placeEn": "KT Zepp Yokohama"
@@ -8786,6 +8786,7 @@
         "dayOfWeek": "土",
         "place": "Kアリーナ横浜",
         "artists": [
+          "=LOVE",
           "大谷映美里",
           "大場花菜",
           "音嶋莉沙",
@@ -8819,10 +8820,9 @@
           "小澤愛実",
           "髙橋舞(≒JOY)",
           "藤沢莉子",
+          "村山結香",
           "山田杏佳",
-          "久保ユリカ",
-          "山野愛月",
-          "Maajuu"
+          "山野愛月"
         ],
         "nameEn": "LAWSON 50th Anniversary presents ＝LOVE・≠ME・≒JOY Special LIVE",
         "placeEn": "K-Arena Yokohama"
@@ -9535,7 +9535,7 @@
         "place": "Kアリーナ横浜",
         "artists": [
           "蓮ノ空女学院スクールアイドルクラブ",
-          "DOLLCHESTRA",
+          "スリーズブーケ",
           "楡井希実",
           "櫻井陽菜",
           "野中ここな",
@@ -9544,8 +9544,8 @@
           "来栖りん",
           "三宅美羽",
           "進藤あまね",
+          "DOLLCHESTRA",
           "みらくらぱーく！",
-          "Edel Note",
           "Edel Note"
         ],
         "nameEn": "LoveLive! Hasunosora Girls' High School Idol Club 5th Live Tour ～4Pair Power Spread!!!!～ ＜Cerise Bouquet presents Clover Stage＞ Day.1",
@@ -9562,7 +9562,7 @@
         "place": "Kアリーナ横浜",
         "artists": [
           "蓮ノ空女学院スクールアイドルクラブ",
-          "DOLLCHESTRA",
+          "スリーズブーケ",
           "楡井希実",
           "櫻井陽菜",
           "野中ここな",
@@ -9571,8 +9571,8 @@
           "来栖りん",
           "三宅美羽",
           "進藤あまね",
+          "DOLLCHESTRA",
           "みらくらぱーく！",
-          "Edel Note",
           "Edel Note"
         ],
         "nameEn": "LoveLive! Hasunosora Girls' High School Idol Club 5th Live Tour ～4Pair Power Spread!!!!～ ＜Cerise Bouquet presents Clover Stage＞ Day.2",
@@ -9944,9 +9944,9 @@
           "櫻井陽菜",
           "葉山風花",
           "来栖りん",
+          "スリーズブーケ",
           "DOLLCHESTRA",
-          "みらくらぱーく！",
-          "Edel Note"
+          "みらくらぱーく！"
         ],
         "nameEn": "LoveLive! Hasunosora Girls' High School Idol Club 5th Live Tour ～4Pair Power Spread!!!!～ ＜Edel Note presents Spade Stage＞ Day.1",
         "placeEn": "Osaka-jo Hall"
@@ -9971,9 +9971,9 @@
           "櫻井陽菜",
           "葉山風花",
           "来栖りん",
+          "スリーズブーケ",
           "DOLLCHESTRA",
-          "みらくらぱーく！",
-          "Edel Note"
+          "みらくらぱーく！"
         ],
         "nameEn": "LoveLive! Hasunosora Girls' High School Idol Club 5th Live Tour ～4Pair Power Spread!!!!～ ＜Edel Note presents Spade Stage＞ Day.2",
         "placeEn": "Osaka-jo Hall"
