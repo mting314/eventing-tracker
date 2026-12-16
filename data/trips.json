@@ -8343,33 +8343,6 @@
         "placeEn": "Animate Ikebukuro Flagship 9F Hall BLACK"
       },
       {
-        "id": "453417",
-        "name": "LIVE STAGE「ぼっち・ざ・ろっく！」2026 RE:boot 2月13日19:00(ライブ)",
-        "href": "/events/453417",
-        "url": "https://www.eventernote.com/events/453417",
-        "date": "2026-02-13",
-        "rawDate": "2026-02-13 (金)",
-        "dayOfWeek": "金",
-        "place": "THEATER MILANO-Za(シアターミラノ座)",
-        "artists": [
-          "守乃まも",
-          "大竹美希",
-          "小山内花凜",
-          "大森未来衣",
-          "山崎里彩",
-          "堀春菜",
-          "月川玲",
-          "未結奈",
-          "ピーターピーター(山口加菜)",
-          "森本さくら",
-          "中橋沙里乃",
-          "野田裕貴",
-          "斉藤瑞季"
-        ],
-        "nameEn": "LIVE STAGE \"Bocchi the Rock!\" 2026 RE:boot 2/1319:00 (Live)",
-        "placeEn": "THEATER MILANO-Za (Shinjuku)"
-      },
-      {
         "id": "442284",
         "name": "デコミク LIVE starring 初音ミク『Hello』　昼公演",
         "href": "/events/442284",
@@ -13786,6 +13759,21 @@
       }
     ],
     "events": [
+      {
+        "id": "397880",
+        "name": "大熊和奏のベアーズビーアンビシャスカレンダー2025 OFFICIAL SHOP限定特典リリースイベント〈チェキお渡し会〉２部",
+        "href": "/events/397880",
+        "url": "https://www.eventernote.com/events/397880",
+        "date": "2025-01-04",
+        "rawDate": "2025-01-04 (土)",
+        "dayOfWeek": "土",
+        "place": "!_東京都内某所",
+        "artists": [
+          "大熊和奏"
+        ],
+        "nameEn": "大熊和奏のベアーズビーアンビシャスカレンダー2025 OFFICIAL SHOP限定特典リリースイベント〈チェキお渡し会〉２部",
+        "placeEn": "!_東京都内某所"
+      },
       {
         "id": "380208",
         "name": "『TV アニメ放送 10周年記念LoveLive! Orchestra Concert＜再演＞』Day.1",
