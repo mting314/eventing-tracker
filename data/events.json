@@ -2253,31 +2253,21 @@
     "placeEn": "Makuhari Messe Event Hall"
   },
   {
-    "id": "453417",
-    "name": "LIVE STAGE「ぼっち・ざ・ろっく！」2026 RE:boot 2月13日19:00(ライブ)",
-    "href": "/events/453417",
-    "url": "https://www.eventernote.com/events/453417",
-    "date": "2026-02-13",
-    "rawDate": "2026-02-13 (金)",
-    "dayOfWeek": "金",
-    "place": "THEATER MILANO-Za(シアターミラノ座)",
+    "id": "454824",
+    "name": "天狼群 壮行会～春雷～",
+    "href": "/events/454824",
+    "url": "https://www.eventernote.com/events/454824",
+    "date": "2026-02-12",
+    "rawDate": "2026-02-12 (木)",
+    "dayOfWeek": "木",
+    "place": "アニメイト池袋本店 9F animate hall BLACK",
     "artists": [
-      "守乃まも",
-      "大竹美希",
-      "小山内花凜",
-      "大森未来衣",
-      "山崎里彩",
-      "堀春菜",
-      "月川玲",
-      "未結奈",
-      "ピーターピーター(山口加菜)",
-      "森本さくら",
-      "中橋沙里乃",
-      "野田裕貴",
-      "斉藤瑞季"
+      "天狼群",
+      "橘杏咲",
+      "花宮初奈"
     ],
-    "nameEn": "LIVE STAGE \"Bocchi the Rock!\" 2026 RE:boot 2/1319:00 (Live)",
-    "placeEn": "THEATER MILANO-Za (Shinjuku)"
+    "nameEn": "Tenrougun Send-Off Party ~Spring Thunder~",
+    "placeEn": "Animate Ikebukuro Flagship 9F Hall BLACK"
   },
   {
     "id": "445734",
