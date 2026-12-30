@@ -2280,6 +2280,23 @@
     "placeEn": "THEATER MILANO-Za (Shinjuku)"
   },
   {
+    "id": "454824",
+    "name": "天狼群 壮行会～春雷～",
+    "href": "/events/454824",
+    "url": "https://www.eventernote.com/events/454824",
+    "date": "2026-02-12",
+    "rawDate": "2026-02-12 (木)",
+    "dayOfWeek": "木",
+    "place": "アニメイト池袋本店 9F animate hall BLACK",
+    "artists": [
+      "天狼群",
+      "橘杏咲",
+      "花宮初奈"
+    ],
+    "nameEn": "Tenrougun Send-Off Party ~Spring Thunder~",
+    "placeEn": "Animate Ikebukuro Flagship 9F Hall BLACK"
+  },
+  {
     "id": "445734",
     "name": "トゲナシトゲアリ Zepp Tour 2026 “拍動の未来” KT Zepp Yokohama",
     "href": "/events/445734",
